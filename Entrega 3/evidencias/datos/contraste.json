@@ -1,0 +1,126 @@
+[
+ {
+  "k": "Descripción producto",
+  "fg": "rgb(98, 98, 107)",
+  "bg": "rgb(255,255,255)",
+  "size": "13.12px",
+  "weight": "400",
+  "r": 6.04
+ },
+ {
+  "k": "Etiqueta \"Precio\"",
+  "fg": "rgb(98, 98, 107)",
+  "bg": "rgb(255,255,255)",
+  "size": "10.4px",
+  "weight": "400",
+  "r": 6.04
+ },
+ {
+  "k": "Insignia categoría (Gama media)",
+  "fg": "rgb(15, 118, 110)",
+  "bg": "rgb(204,251,241)",
+  "size": "10.88px",
+  "weight": "700",
+  "r": 4.86
+ },
+ {
+  "k": "Insignia (Entrada gaming)",
+  "fg": "rgb(22, 101, 52)",
+  "bg": "rgb(220,252,231)",
+  "size": "10.88px",
+  "weight": "700",
+  "r": 6.49
+ },
+ {
+  "k": "Insignia (Gama media-alta)",
+  "fg": "rgb(138, 69, 0)",
+  "bg": "rgb(255,243,230)",
+  "size": "10.88px",
+  "weight": "700",
+  "r": 6.55
+ },
+ {
+  "k": "Subtítulo hero",
+  "fg": "rgba(255, 255, 255, 0.7)",
+  "bg": "rgb(244,246,250)",
+  "size": "16px",
+  "weight": "400",
+  "r": 1.08
+ },
+ {
+  "k": "Enlaces navegación",
+  "fg": "rgba(255, 255, 255, 0.78)",
+  "bg": "rgb(15,30,60)",
+  "size": "14.08px",
+  "weight": "600",
+  "r": 16.52
+ },
+ {
+  "k": "Botón primario \"Ver computadores\"",
+  "fg": "rgb(255, 255, 255)",
+  "bg": "rgb(0,102,204)",
+  "size": "16px",
+  "weight": "600",
+  "r": 5.57
+ },
+ {
+  "k": "Cantidad (output)",
+  "fg": "rgb(29, 29, 31)",
+  "bg": "rgb(245,245,247)",
+  "size": "15.2px",
+  "weight": "600",
+  "r": 15.46
+ },
+ {
+  "k": "Placeholder buscador",
+  "fg": "rgb(117, 117, 117)",
+  "bg": "rgb(255,255,255)",
+  "size": "16px",
+  "r": 4.61
+ },
+ {
+  "k": "Borde del control de cantidad (no textual)",
+  "fg": "rgb(161, 161, 171)",
+  "bg": "rgb(255,255,255)",
+  "r": 2.56
+ },
+ {
+  "k": "Botón \"−\" deshabilitado",
+  "fg": "rgb(131, 131, 142)",
+  "bg": "rgb(245,245,247)",
+  "size": "17.6px",
+  "r": 3.44
+ },
+ {
+  "k": "Descuento por encuesta (verde)",
+  "fg": "rgb(22, 101, 52)",
+  "bg": "rgb(255,255,255)",
+  "size": "16px",
+  "weight": "600",
+  "r": 7.13
+ },
+ {
+  "k": "Nota de pago",
+  "fg": "rgb(83, 83, 93)",
+  "bg": "rgb(255,255,255)",
+  "size": "14px",
+  "weight": "400",
+  "r": 7.6
+ },
+ {
+  "k": "Botón \"Eliminar\"",
+  "fg": "rgb(48, 48, 58)",
+  "bg": "rgb(245,245,247)",
+  "size": "17.6px",
+  "weight": "400",
+  "r": 11.98
+ },
+ {
+  "k": "Botón \"Ir a pagar\"",
+  "fg": "rgb(255, 255, 255)",
+  "bg": "rgb(0,102,204)",
+  "size": "16px",
+  "weight": "600",
+  "r": 5.57
+ }
+]

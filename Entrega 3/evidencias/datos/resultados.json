@@ -1,0 +1,354 @@
+{
+ "axe_inicio": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "n": 1,
+   "nodes": [
+    {
+     "t": ".cart-btn",
+     "s": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   ]
+  }
+ ],
+ "taborder_inicio": [
+  {
+   "tag": "A",
+   "txt": "Saltar al contenido",
+   "outline": "solid 3px rgb(255, 255, 255)",
+   "shadow": "rgb(0, 102, 204) 0px 0px 0px 5px",
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "txt": "FiveBuys",
+   "outline": "solid 3px rgb(255, 255, 255)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "INPUT",
+   "txt": "Buscar computadores gamer, Intel, Ryzen.",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "rgb(244, 124, 32) 0px 0px 0px 2px inset",
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "txt": "Nosotros",
+   "outline": "solid 3px rgb(255, 255, 255)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "txt": "Contacto",
+   "outline": "solid 3px rgb(255, 255, 255)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(255, 255, 255)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "txt": "Ver computadores",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Menos",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Más",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Carrito",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "INPUT",
+   "txt": "",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "INPUT",
+   "txt": "",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "SELECT",
+   "txt": "Selecciona una opción\nConsulta general\nS",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "TEXTAREA",
+   "txt": "",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "txt": "Enviar mensaje",
+   "outline": "solid 3px rgb(0, 102, 204)",
+   "shadow": "none",
+   "visible": true
+  },
+  {
+   "tag": "BODY",
+   "txt": "Saltar al contenido\nFiveBuys\nBuscar comp",
+   "outline": "none 3px rgb(26, 26, 46)",
+   "shadow": "none",
+   "visible": true
+  }
+ ],
+ "toast": "Cantidad: 1.",
+ "cart_count": "1",
+ "empty_state": "No se encontraron productos para esa busqueda.",
+ "axe_carrito": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "n": 1,
+   "nodes": [
+    {
+     "t": ".cart-btn",
+     "s": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   ]
+  }
+ ],
+ "checkout_status": "No pudimos abrir el pago. Reintenta.",
+ "axe_encuesta": [],
+ "vaciar_dialog": [],
+ "vaciar_status": "Carrito vaciado.",
+ "axe_contacto": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "n": 1,
+   "nodes": [
+    {
+     "t": ".cart-btn",
+     "s": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   ]
+  }
+ ],
+ "contact_errors": [
+  "contact-name:",
+  "contact-email:",
+  "contact-subject:Selecciona una opción\nConsulta general\nSoporte de compra\nDespacho\nDevoluciones\nO",
+  "contact-message:"
+ ],
+ "axe_acercade": [
+  {
+   "id": "label-content-name-mismatch",
+   "impact": "serious",
+   "help": "Elements must have their visible text as part of their accessible name",
+   "n": 1,
+   "nodes": [
+    {
+     "t": ".cart-btn",
+     "s": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+    }
+   ]
+  }
+ ],
+ "reflow_320_scrollX": 320
+}

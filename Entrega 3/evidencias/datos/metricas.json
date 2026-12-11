@@ -1,0 +1,28 @@
+{
+ "tasa_exito": 1.0,
+ "ic95_wald_ajustado": [
+  0.3825195395405865,
+  1
+ ],
+ "tiempo_media_s": 55.333333333333336,
+ "tiempo_de_s": 8.32666399786453,
+ "tiempo_ic95_s": [
+  34.64708381557128,
+  76.0195828510954
+ ],
+ "tiempo_media_geometrica_s": 54.894121376335285,
+ "tiempo_min_max": [
+  46,
+  62
+ ],
+ "seq_media": 6,
+ "seq_de": 1.0,
+ "sus": {
+  "A (X)": 50.0,
+  "B (O)": 42.5,
+  "C (u)": null
+ },
+ "sus_media_completos": 46.25,
+ "sus_media_items_pares": 4.8,
+ "sus_media_items_impares": 4.571428571428571
+}
